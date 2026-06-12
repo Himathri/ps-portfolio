@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad-quiz" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#grad-quiz)" rx="10" />
+  <!-- Phone and Checkbox Drawing -->
+  <rect x="160" y="60" width="80" height="140" fill="#ffffff" opacity="0.15" rx="10" />
+  <rect x="165" y="70" width="70" height="110" fill="#ffffff" opacity="0.1" rx="4" />
+  <circle cx="200" cy="190" r="5" fill="#ffffff" opacity="0.5" />
+  <!-- QR Box outline -->
+  <rect x="180" y="90" width="40" height="40" fill="#ffffff" />
+  <rect x="185" y="95" width="10" height="10" fill="#0ea5e9" />
+  <rect x="205" y="95" width="10" height="10" fill="#0ea5e9" />
+  <rect x="185" y="115" width="10" height="10" fill="#0ea5e9" />
+  <rect x="205" y="115" width="5" height="5" fill="#0ea5e9" />
+  <text x="200" y="240" font-family="'Outfit', sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">QR QUIZ STATION</text>
+  <text x="200" y="262" font-family="'Inter', sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Interactive Sustainability Quiz</text>
+</svg>

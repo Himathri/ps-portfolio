@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad-team" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#grad-team)" rx="10" />
+  <!-- Team Avatars silhouette -->
+  <circle cx="160" cy="110" r="20" fill="#ffffff" opacity="0.4" />
+  <path d="M125,160 C125,140 195,140 195,160 Z" fill="#ffffff" opacity="0.4" />
+  
+  <circle cx="200" cy="95" r="22" fill="#ffffff" />
+  <path d="M160,160 C160,135 240,135 240,160 Z" fill="#ffffff" />
+  
+  <circle cx="240" cy="110" r="20" fill="#ffffff" opacity="0.5" />
+  <path d="M205,160 C205,140 275,140 275,160 Z" fill="#ffffff" opacity="0.5" />
+  
+  <text x="200" y="240" font-family="'Outfit', sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">PROJECT TEAM PHOTO</text>
+  <text x="200" y="262" font-family="'Inter', sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Watch • Learn • Grow Team Members</text>
+</svg>

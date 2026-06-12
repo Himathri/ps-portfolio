@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad-profile" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+    <clipPath id="circle-clip">
+      <circle cx="100" cy="100" r="90" />
+    </clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="95" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="5" />
+  <g clip-path="url(#circle-clip)">
+    <!-- Background Gradient -->
+    <rect width="200" height="200" fill="url(#grad-profile)" />
+    <!-- Floating background circles -->
+    <circle cx="50" cy="50" r="40" fill="#ffffff" opacity="0.1" />
+    <circle cx="150" cy="140" r="60" fill="#ffffff" opacity="0.1" />
+    <!-- Student Avatar Drawing -->
+    <circle cx="100" cy="80" r="35" fill="#ffffff" />
+    <path d="M40 160 C 40 120, 160 120, 160 160 Z" fill="#ffffff" opacity="0.9" />
+    <circle cx="100" cy="80" r="30" fill="#f8fafc" />
+    <!-- Graduation Cap or details -->
+    <polygon points="100,35 130,45 100,55 70,45" fill="#1e3a8a" />
+    <rect x="97" y="45" width="6" height="15" fill="#1e3a8a" />
+  </g>
+</svg>

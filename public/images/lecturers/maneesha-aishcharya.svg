@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad-ma" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+  </defs>
+  <rect width="150" height="150" fill="url(#grad-ma)" rx="10" />
+  <circle cx="75" cy="75" r="50" fill="#ffffff" opacity="0.1" />
+  <!-- Handshake/Negotiation Icon -->
+  <path d="M50,70 L55,65 C60,60 68,60 73,65 L77,69 C82,74 90,74 95,69 L100,74 L80,94 C75,99 67,99 62,94 Z" fill="#ffffff" />
+  <path d="M100,74 L95,69 C90,74 82,74 77,69 L73,65 C68,60 60,60 55,65 L50,70 L65,85 C70,90 78,90 83,85 Z" fill="#ffffff" opacity="0.8" />
+  <text x="75" y="125" font-family="'Outfit', sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">MRS. MANEESHA AISHCHARYA</text>
+  <text x="75" y="137" font-family="'Inter', sans-serif" font-size="8" fill="#cbd5e1" text-anchor="middle">Negotiation Skills</text>
+</svg>

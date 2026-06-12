@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad-video" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#grad-video)" rx="10" />
+  <!-- Display Monitor Drawing -->
+  <rect x="110" y="70" width="180" height="110" fill="#ffffff" opacity="0.15" rx="8" />
+  <rect x="120" y="80" width="160" height="90" fill="#ffffff" opacity="0.1" rx="4" />
+  <rect x="170" y="180" width="60" height="30" fill="#ffffff" opacity="0.3" />
+  <rect x="150" y="210" width="100" height="10" fill="#ffffff" opacity="0.3" rx="2" />
+  <!-- Play button icon -->
+  <polygon points="190,110 220,125 190,140" fill="#ffffff" />
+  <text x="200" y="250" font-family="'Outfit', sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">VIDEO STATION</text>
+  <text x="200" y="272" font-family="'Inter', sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Environmental Documentaries</text>
+</svg>

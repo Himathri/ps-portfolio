@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad-hj" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+  </defs>
+  <rect width="150" height="150" fill="url(#grad-hj)" rx="10" />
+  <circle cx="75" cy="75" r="50" fill="#ffffff" opacity="0.1" />
+  <!-- Brain/Heart/EQ Icon -->
+  <path d="M75,45 C65,45 57,53 57,63 C57,75 75,95 75,95 C75,95 93,75 93,63 C93,53 85,45 75,45 Z" fill="#ffffff" />
+  <circle cx="75" cy="63" r="5" fill="#3b82f6" />
+  <text x="75" y="125" font-family="'Outfit', sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">MRS. HUBIKA JOSHI</text>
+  <text x="75" y="137" font-family="'Inter', sans-serif" font-size="8" fill="#cbd5e1" text-anchor="middle">Emotional Intelligence</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad-act" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#grad-act)" rx="10" />
+  <!-- Celebration activities icon -->
+  <path d="M150,90 Q170,120 200,90 Q230,120 250,90" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+  <!-- Stars -->
+  <polygon points="200,60 203,70 213,70 205,76 208,86 200,80 192,86 195,76 187,70 197,70" fill="#ffffff" />
+  <polygon points="140,110 142,116 148,116 143,120 145,126 140,122 135,126 137,120 132,116 138,116" fill="#ffffff" opacity="0.6" />
+  <polygon points="260,110 262,116 268,116 263,120 265,126 260,122 255,126 257,120 252,116 258,116" fill="#ffffff" opacity="0.8" />
+  <text x="200" y="240" font-family="'Outfit', sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">EVENT ACTIVITIES</text>
+  <text x="200" y="262" font-family="'Inter', sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">Stall Presentation &amp; Networking</text>
+</svg>
