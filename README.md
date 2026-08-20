@@ -1,16 +1,32 @@
-# React + Vite
+# Professional Skills Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, interactive portfolio website created for the **Professional Skills (PS) Module**.
 
-Currently, two official plugins are available:
+The website showcases my learning journey through the module, including lecture insights, key learnings, reflections, and the **Watch • Learn • Grow** environmental awareness project.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### ✨ Features
 
-## React Compiler
+* Interactive lecturer profiles
+* Lecture summaries and key takeaways
+* Professional Skills project showcase
+* Responsive design for desktop and mobile
+* Modern animations and interactive UI
+* About Me and Contact sections
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🛠️ Built With
 
-## Expanding the ESLint configuration
+* React
+* JavaScript
+* HTML
+* CSS
+* Vite
+* Framer Motion
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🌐 Live Website
+
+**[View Portfolio](https://ps-portfolio-black.vercel.app/)**
+
+### 👩‍💻 Author
+
+**Himathri Giridaran**
+Professional Skills Module | Faculty of Computing
