@@ -29,4 +29,4 @@ The website showcases my learning journey through the module, including lecture 
 ### 👩‍💻 Author
 
 **Himathri Giridaran**
-Professional Skills Module | Faculty of Computing
+Professional Skills Module | BSc (Hons) in Computer Science
